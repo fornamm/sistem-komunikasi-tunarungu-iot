@@ -1,0 +1,34 @@
+# ============================================================
+# Sistem Komunikasi Tunarungu Berbasis Gesture - PTA Skripsi
+# Requirements (Python 3.11.x)
+# Install: pip install -r requirements.txt
+# ============================================================
+
+# Computer Vision & Hand Tracking
+# Catatan: mediapipe 0.10.x adalah versi terakhir yang masih mendukung
+# mp.solutions.hands API. Versi 1.x.x menghapus API ini.
+opencv-python==5.0.0.93
+mediapipe==0.10.21
+
+# Machine Learning
+scikit-learn==1.9.1
+# Catatan: numpy di-downgrade ke 1.26.x karena mediapipe 0.10.x
+# tidak kompatibel dengan numpy 2.x
+numpy==1.26.4
+pandas==3.0.6
+
+# GUI & Image Processing
+Pillow==12.3.0
+
+# IoT / MQTT Communication
+paho-mqtt==2.1.0
+
+# Text-to-Speech (offline)
+pyttsx3==2.99
+
+# Visualization & Reporting
+matplotlib==3.11.2
+seaborn>=0.12.0
+
+# Utilities (sudah built-in Python, tidak perlu install)
+# sqlite3, threading, queue, time, os, csv, pickle, math, random

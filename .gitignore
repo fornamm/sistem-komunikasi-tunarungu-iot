@@ -1,0 +1,44 @@
+# ============================================================
+# .gitignore — Sistem Komunikasi Tunarungu Berbasis Gesture
+# ============================================================
+
+# Dataset (bisa besar, tidak perlu di-commit)
+data/*.csv
+dataset.csv
+
+# Model files (di-generate ulang dari training)
+models/*.pkl
+*.pkl
+
+# Database log
+logs/*.db
+*.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual environment
+venv/
+env/
+.venv/
+.env/
+
+# IDE / Editor
+.vscode/settings.json
+.idea/
+*.suo
+*.user
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Output gambar training (opsional, bisa di-commit untuk dokumentasi)
+# training_history.png
+
+# Log files
+*.log
